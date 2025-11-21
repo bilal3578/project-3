@@ -46,4 +46,3 @@ A Matplotlib graph window will appear with the runtime plot.
 ## Notes
 
 -   Modify input sizes inside `runtime_analysis.py` as needed.
--   The project is modular --- feel free to extend it.
